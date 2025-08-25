@@ -1,0 +1,41 @@
+/* Reset some default margins */
+body, h1, p {
+    margin: 0;
+    padding: 0;
+}
+
+/* Body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 12px;
+    background: #fff;
+}
+
+/* Heading */
+h1 {
+    font-size: 2rem;
+    color: #1E90FF; /* modern blue */
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Paragraphs */
+p {
+    margin-bottom: 16px;
+    font-size: 1rem;
+}
+
+/* Subtle hover effect for engagement */
+p:hover {
+    background-color: #f0f8ff;
+    border-left: 4px solid #1E90FF;
+    padding-left: 12px;
+    transition: all 0.3s ease;
+}
